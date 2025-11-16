@@ -1,0 +1,7 @@
+1. Install & Configure Git
+
+Check if Git is installed:
+* git --version
+
+Set your Git identity (first time only):
+* 
